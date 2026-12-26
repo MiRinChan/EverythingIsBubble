@@ -1,0 +1,2 @@
+-keep class com.mirin.everythingisbubble.BubbleRecentsHook { *; }
+-dontwarn de.robv.android.xposed.**

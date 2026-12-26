@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EverythingIsBubble</string>
+    <string name="module_description">在多任务菜单中添加 Bubble（气泡小窗）按钮，支持在任意第三方启动器上开启 Android 17 新版气泡小窗。</string>
+</resources>
